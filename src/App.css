@@ -1,0 +1,135 @@
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+.ui-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hud {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.title-screen, .game-over {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 40px;
+  border: 1px solid #0ff;
+  text-align: center;
+  pointer-events: auto;
+  backdrop-filter: blur(10px);
+}
+
+.subtitle {
+  color: #f0f;
+  letter-spacing: 0.3em;
+  font-size: 0.8rem;
+  margin-top: -10px;
+  margin-bottom: 30px;
+}
+
+.ritual {
+  margin-top: 20px;
+  padding: 15px 30px;
+  border: 2px solid #0ff;
+  color: #0ff;
+  cursor: pointer;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0px #0ff; }
+  50% { box-shadow: 0 0 20px #0ff; }
+  100% { box-shadow: 0 0 0px #0ff; }
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #0ff;
+  text-shadow: 0 0 10px #0ff;
+}
+
+.accel-button {
+  position: absolute;
+  bottom: 40px;
+  right: 40px;
+  width: 120px;
+  height: 120px;
+  background: rgba(0, 255, 255, 0.2);
+  border: 2px solid #0ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0ff;
+  font-weight: bold;
+  user-select: none;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+  pointer-events: auto;
+}
+
+.accel-button:active {
+  background: rgba(0, 255, 255, 0.5);
+  transform: scale(0.95);
+}
+
+.controls-hint {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 10px;
+}
+
+.fluid-container {
+  margin-top: 20px;
+  width: 200px;
+}
+
+.fluid-label {
+  font-size: 0.7rem;
+  color: #0ff;
+  margin-bottom: 5px;
+  text-shadow: 0 0 5px #0ff;
+}
+
+.fluid-bar-bg {
+  width: 100%;
+  height: 100%;
+  height: 10px;
+  background: rgba(0, 255, 255, 0.1);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+}
+
+.fluid-bar-fill {
+  height: 100%;
+  transition: width 0.1s ease-out, background 0.3s;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}

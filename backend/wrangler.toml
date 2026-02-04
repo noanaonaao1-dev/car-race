@@ -1,0 +1,8 @@
+name = "glide-fluid-backend"
+main = "src/index.ts"
+compatibility_date = "2023-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "glide-fluid-db"
+database_id = "your-id-here"
